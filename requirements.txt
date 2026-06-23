@@ -1,0 +1,14 @@
+# Análisis BancoNova — dependencias
+# Núcleo del análisis (imports del notebook)
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+
+# Para ejecutar el notebook (.ipynb) en VS Code / Jupyter
+ipykernel
+notebook
+
+# EDA automática (opcional · sección 6 del notebook)
+# ydata-profiling
